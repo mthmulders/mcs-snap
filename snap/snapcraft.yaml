@@ -1,6 +1,6 @@
-# Generated with JReleaser 1.26.0
+# Generated with JReleaser 1.27.0
 name: maven-central-search
-version: "0.11.2"
+version: "0.11.4"
 summary: Maven Central Search
 description: |
   Search Maven Central from your command line!
@@ -29,7 +29,7 @@ apps:
 parts:
   mcs:
     plugin: dump
-    source: https://github.com/mthmulders/mcs/releases/download/v0.11.2/mcs-0.11.2-linux-x86_64.tar.gz
-    source-checksum: sha256/81bed11b1e5248c595f45a59e6b30f30a1c602e60800b2662cc668ca19d7096a
+    source: https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-linux-x86_64.tar.gz
+    source-checksum: sha256/eb820412410a99966f8db2e7ac2c83c4e2c24ba3f34af2061cd279c817ed8467
     stage-packages:
       - curl
